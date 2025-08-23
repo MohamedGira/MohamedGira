@@ -17,18 +17,20 @@ Here are some ideas to get you started:
 <h1 align="center">Hi there, I'm Mohamed Gira 👋</h1>
 
 
-- 🔭 I’m currently working on [AstronomyClub](https://github.com/MohamedGira/Astronomy-Club)
+- 🔭 I’m currently working on [Siemens EDA](https://www.siemens.com/)
 
 - 💬 Ask me about 
   - Backend Development using **Node.js , Express.js, MongoDB**.
   - Backend Development using **Django**
-  - Machine Learning
+  - Frontend Development using **React**.
+  - DevOps & CI/CD
+  - Docker & Kubernetes 
   - Data structures & Algorithms
   - Advanced Software Design & Engineering
   - Problem Solving
   - Anything else :)
 
-- 🌱 I’m currently learning **Frontend Development with React.js**
+- 🌱 I’m currently learning **Kubernetes**
 
 - 📫 How to reach me **mohamedgira0901@gmail.com**
 
