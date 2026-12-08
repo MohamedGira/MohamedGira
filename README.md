@@ -17,20 +17,19 @@ Here are some ideas to get you started:
 <h1 align="center">Hi there, I'm Mohamed Gira 👋</h1>
 
 
-- 🔭 I’m currently working on [Siemens EDA](https://www.siemens.com/)
+- 🔭 I’m currently working on [Noon]([noon.com/](https://www.noon.com/))
 
 - 💬 Ask me about 
+  - DevOps & CI/CD
   - Backend Development using **Node.js , Express.js, MongoDB**.
   - Backend Development using **Django**
   - Frontend Development using **React**.
-  - DevOps & CI/CD
   - Docker & Kubernetes 
   - Data structures & Algorithms
   - Advanced Software Design & Engineering
   - Problem Solving
   - Anything else :)
 
-- 🌱 I’m currently learning **Kubernetes**
 
 - 📫 How to reach me **mohamedgira0901@gmail.com**
 
